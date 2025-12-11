@@ -158,6 +158,7 @@ members = [
     "examples/exex-test",
     "examples/full-contract-state",
     "examples/manual-p2p/",
+    "examples/mempool-only-node/",
     "examples/network-txpool/",
     "examples/network/",
     "examples/network-proxy/",

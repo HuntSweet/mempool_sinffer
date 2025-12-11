@@ -1,0 +1,23 @@
+[package]
+name = "example-mempool-only-node"
+version = "0.0.0"
+publish = false
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+reth-ethereum = { workspace = true, features = ["test-utils", "network", "pool", "provider", "evm", "consensus"] }
+reth-rpc = { workspace = true }
+reth-rpc-builder = { workspace = true }
+reth-rpc-server-types = { workspace = true }
+reth-network-peers = { workspace = true }
+reth-chainspec = { workspace = true }
+reth-primitives = { workspace = true }
+alloy-primitives = { workspace = true }
+eyre.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+clap = { workspace = true, features = ["derive"] }
+jsonrpsee = { workspace = true }
+

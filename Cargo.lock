@@ -3629,6 +3629,26 @@ dependencies = [
 ]
 
 [[package]]
+name = "example-mempool-only-node"
+version = "0.0.0"
+dependencies = [
+ "alloy-primitives",
+ "clap",
+ "eyre",
+ "jsonrpsee",
+ "reth-chainspec",
+ "reth-ethereum",
+ "reth-network-peers",
+ "reth-primitives",
+ "reth-rpc",
+ "reth-rpc-builder",
+ "reth-rpc-server-types",
+ "tokio",
+ "tracing",
+ "tracing-subscriber 0.3.22",
+]
+
+[[package]]
 name = "example-network"
 version = "0.0.0"
 dependencies = [
